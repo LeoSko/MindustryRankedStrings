@@ -527,6 +527,7 @@
     "PREDICT_LOST": "[scarlet]Prediction lost[white] on match #@: stake @ gone (@).",
     "SPECTATE_CANT_FIND_MATCH": "[scarlet]Can't find specified match",
     "SPECTATE_MATCH_OVER": "[scarlet]This match is over.",
+    "SPECTATE_NO_MATCHES": "No match to watch now.",
     "BUILD_RESTRICTION": "[scarlet]You should complete [yellow]@[] more ranked matches\nbefore being able to interact or build in lobby.\n\nSend [yellow]/r[] and wait for a match",
     "BUILD_RESTRICTION_HIDDEN_NAME": "[scarlet]Building in lobby is restricted for hidden names.",
     "BUILDING_BLOCKED": "[scarlet]Building in lobby is temporarily blocked by admins",

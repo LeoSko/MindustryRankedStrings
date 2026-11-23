@@ -328,6 +328,7 @@
     "SPECTATE_LIST": "Наявні матчі:\n@\nДолучіться за допомогою команди [yellow]/s [orange][id кімнати або нік]",
     "SPECTATE_CANT_FIND_MATCH": "[scarlet]Неможливо знайти вказану гру",
     "SPECTATE_MATCH_OVER": "[scarlet]Ця гра вже закінчилася.",
+    "SPECTATE_NO_MATCHES": "Зараз немає матчів для перегляду.",
     "BUILD_RESTRICTION": "[scarlet]Ви повинні завершити ще [yellow]@[] матчів до того,\nяк зможете будувати в Центрі.\n\nНадішліть [yellow]/r[] і чекайте матчу",
     "AI_WRONG_LEVEL": "[scarlet]Неправильний рівень ШІ: [yellow]@\n[scarlet]Наявні рівні: [yellow]easy, noob, normal, hard, extreme",
     "AI_EXAMPLE_USAGE": "Приклади використання:\n[yellow]/ai easy\n/ai HARD[]\nНаявні рівні: [yellow]easy, noob, normal, hard, extreme",

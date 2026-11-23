@@ -447,6 +447,7 @@
     "SPECTATE_LIST": "Доступные матчи:\n@\nПрисоединиться через [yellow]/s [orange][roomid/ник]",
     "SPECTATE_CANT_FIND_MATCH": "[scarlet]Этот матч не найден.",
     "SPECTATE_MATCH_OVER": "[scarlet]Этот матч уже закончился.",
+    "SPECTATE_NO_MATCHES": "Сейчас нет матчей для просмотра.",
     "BUILD_RESTRICTION": "[scarlet]Вам нужно завершить ещё [yellow]@[] рейтинговых матчей\nчтобы получить возможность взаимодействовать или строить в лобби.\n\nНапишите [yellow]/r[] и подождите противника",
     "AI_WRONG_LEVEL": "[scarlet]Неверный уровень: [yellow]@\n[scarlet]Доступные уровни: [yellow]easy, noob, normal, hard, extreme",
     "AI_EXAMPLE_USAGE": "Пример использования:\n[yellow]/ai easy\n/ai HARD[]\nДоступные уровни и их рейтинг:\n@Рекомендуемый: [yellow]/ai @\nТакже можно выбрать карту: [yellow]/ai @ @",

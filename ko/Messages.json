@@ -376,6 +376,7 @@
     "SPECTATE_LIST": "가능한 경기:\n@\n[yellow]/s [orange][경기id][]를 통해 입장하세요.",
     "SPECTATE_CANT_FIND_MATCH": "[scarlet]해당 경기를 찾을 수 없습니다.",
     "SPECTATE_MATCH_OVER": "[scarlet]이 경기는 이미 끝났습니다.",
+    "SPECTATE_NO_MATCHES": "지금 관전할 수 있는 경기가 없습니다.",
     "BUILD_RESTRICTION": "[scarlet]로비에서 건설하기 전에 [yellow]@[]번 이상 경기를 완료해야 합니다.\n\n[yellow]/r[]을 입력하고 상대를 기다리세요.",
     "BUILD_RESTRICTION_HIDDEN_NAME": "[scarlet]히든 네임은 로비에서 건설이 제한됩니다.",
     "BUILDING_BLOCKED": "[scarlet]관리자에 의해 일시적으로 로비에서 건설이 제한됩니다.",

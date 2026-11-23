@@ -100,7 +100,7 @@
     "AUTOSPEC_PLAYER": "[lime]AUTO[] @ @ [gray]·[] @ [gray]·[] @ apm",
     "AUTOSPEC_BATTLE": "[lime]AUTO[] [orange]battle[] @ [gray]vs[] @ [gray]·[] @ units [gray]·[] @ dmg/s",
     "AUTOSPEC_DUEL": "[lime]AUTO[] [red]duel[] @ [gray]vs[] @",
-    "AUTOSPEC_PAUSED": "[gray]AUTO camera paused: you moved the camera. It comes back in @ s. Turn it off: [yellow]/ui[]",
+    "AUTOSPEC_PAUSED": "[gray]AUTO camera paused: you moved the camera. It comes back in @ s. Turn it off: [yellow]/ac[]",
     "AUTOSPEC_DOING_FIGHT": "[red]fighting[] @ enemies near",
     "AUTOSPEC_DOING_BUILD": "[yellow]building[] @",
     "AUTOSPEC_DOING_COMMAND": "[cyan]commanding[]@",

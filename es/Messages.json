@@ -56,7 +56,7 @@
     "DISCORD_UNLINK_SUCCESS": "[green]Tu cuenta fue desvincolada correctamente",
     "DISCORD_UNLINK_NO_LINKS": "[scarlet]Su cuenta no está conectada, envía [yellow]/linkdiscord[]",
     "DISCORD_ALREADY_HAS_LINK": "[scarlet]Este discord ya está conectada, usa otra cuenta o desvincule discord a través del sitio web [yellow]ranked.ddns.net",
-    "INTERNAL_ERROR": "[scarlet]Error interno, ponerse en contacto con los administradores en Discord @",
+    "INTERNAL_ERROR": "[scarlet]Error interno. Los administradores recibieron un aviso.",
     "CURRENT_CHATLANG": "Idiomas de chat actuales: @",
     "CMD_DESCRIPTION_linkdiscord": "connecta a tu Discord (a través del sitio web)"
   },

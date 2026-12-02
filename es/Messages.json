@@ -51,6 +51,7 @@
     "CMD_DESCRIPTION_timer": "configurar el Timer a minutos + segundos",
     "CMD_DESCRIPTION_cleartimer": "borra el Timer",
     "DISCORD_LINK_SUCCESS": "[green]Su cuenta fue conectada correctamente al user [yellow]@#@",
+    "DISCORD_LINK_MOVED": "[accent]Este Discord estaba conectado a tu registro de jugador anterior. La conexión pasó a esta cuenta.",
     "DISCORD_LINK_INVALID_DISCORD_TOKEN": "[red]Token no encontrado, obtenga su token en [yellow]ranked.ddns.net",
     "DISCORD_LINK_ALREADY_LINKED": "[scarlet]Tu cuenta ya está conectada al user [green]@[], envía [yellow]/unlinkdiscord[] para desligar",
     "DISCORD_UNLINK_SUCCESS": "[green]Tu cuenta fue desvincolada correctamente",

@@ -41,6 +41,7 @@
     "ALREADY_HAS_TIMER": "[red]Timer is already set in @ minutes @ seconds, send [yellow]/cleartimer[red] first",
     "KICK_PLAYER_ID_ONLINE": "[scarlet]You are already online from another device.",
     "DISCORD_LINK_SUCCESS": "[green]Your account was successfully linked to user [yellow]@#@",
+    "DISCORD_LINK_MOVED": "[accent]This Discord was linked to your old player record. The link moved to this account.",
     "DISCORD_LINK_INVALID_DISCORD_TOKEN": "[red]Token was not found, get your token at [yellow]ranked.ddns.net",
     "DISCORD_LINK_ALREADY_LINKED": "[scarlet]Your account is already linked to user [green]@[], send [yellow]/unlinkdiscord[] to unlink",
     "DISCORD_UNLINK_SUCCESS": "[green]Your account was unlinked successfully",

@@ -51,6 +51,7 @@
     "CMD_DESCRIPTION_timer": "поставити таймер (хвилини + секунди)",
     "CMD_DESCRIPTION_cleartimer": "очищує таймер",
     "DISCORD_LINK_SUCCESS": "[green]Ваш обліковий запис успішно привʼязано до користувача [yellow]@#@",
+    "DISCORD_LINK_MOVED": "[accent]Цей Discord був прив'язаний до вашого старого запису гравця. Прив'язку перенесено на цей акаунт.",
     "DISCORD_LINK_INVALID_DISCORD_TOKEN": "[red]Токен не знайдено, отримайте його на [yellow]ranked.ddns.net",
     "DISCORD_LINK_ALREADY_LINKED": "[scarlet]Ваш обліковий запис вже зʼєднано з користувачем [green]@[], надішліть [yellow]/unlinkdiscord[], щоби відʼєднати",
     "DISCORD_UNLINK_SUCCESS": "[green] Ваш обліковий запис успішно від’єднано",

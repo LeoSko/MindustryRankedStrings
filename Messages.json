@@ -782,6 +782,7 @@
     "AI_GG_COMMON_19": "Good job, you're a skilled player.",
     "AI_GG_COMMON_20": "I'll have to up my game if I want to beat you next time.",
     "AI_GG_WIN_1": "GG, I came out on top this time!",
+    "AI_TRY_EXPERIMENTAL": "[accent]You beat EXTREME. Next level: [purple]/ai experimental[accent], the new AI.",
     "AI_GG_WIN_2": "Nice try, but I had the upper hand this time.",
     "AI_GG_WIN_3": "I'll take that win, good game!",
     "AI_GG_WIN_4": "Nice strategy, but I was one step ahead.",

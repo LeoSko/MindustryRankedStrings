@@ -466,7 +466,7 @@
     "SERVER_DESCRIPTION_2V2": "[#@]@",
     "SERVER_DESCRIPTION_3V3": "[#@]@",
     "SERVER_DESCRIPTION_HEX": "[green]new quality level of hex\n[#@]@",
-    "WELCOME_MESSAGE": "[red]Welcome to Ranked PvP!\n\n[white]Tap the label in top-left corner\nto get into the queue (or write [yellow]/r[])\nmatchmaking can take several minutes\n\nwrite [yellow]/help[white] to list all commands\n\nyou are advised to complete\n[yellow]/tutorial[] before going for a match\n\nLeave feedback in\n[blue]Discord %discord%[white]\n[yellow]@[white]",
+    "WELCOME_MESSAGE": "[red]Welcome to Ranked PvP!\n[white]Tap the top-left label or write [yellow]/r[white] to find a match\n[yellow]/ai[white] plays against AI, [yellow]/help[white] lists all commands",
     "FIRST_JOIN_TITLE": "Welcome to Ranked PvP!",
     "FIRST_JOIN_TEXT": "What do you want to do first?",
     "FIRST_JOIN_TUTORIAL": "[yellow]Tutorial[white] (2 min)",

@@ -365,7 +365,7 @@
     "DAILY_NO_NODE": "[scarlet]Нет доступного сервера матчей. Попробуйте через минуту.",
     "DAILY_RESULT_WON": "[accent]Ежедневная осада:[] [green]победа за @[]. Серия: [accent]@[] дн. [yellow]/daily[] - таблица.",
     "DAILY_RESULT_LOST": "[accent]Ежедневная осада:[] [orange]продержались @[]. Серия: [accent]@[] дн. [yellow]/daily[] - ещё попытка.",
-    "WELCOME_MESSAGE": "[red]Добро пожаловать в рейтинговый PvP!\n\n[white]Чтобы встать в очередь нажмите на надпись\nв левом верхнем углу (или напишите [yellow]/r[])\nподбор игроков может занять несколько минут\n\nнапишитe [yellow]/help[white] чтобы посмотреть все команды сервера\n\nрекомендуется пройти обучение\nкомандой [yellow]/tutorial[] перед боем\n\nОтставить отзыв можно в [blue]Discord %discord%[white]\n[yellow]@[white]",
+    "WELCOME_MESSAGE": "[red]Добро пожаловать в рейтинговый PvP!\n[white]Нажмите надпись слева вверху или напишите [yellow]/r[white] для поиска матча\n[yellow]/ai[white]: игра против ИИ, [yellow]/help[white]: все команды",
     "FIRST_JOIN_TITLE": "Добро пожаловать в Ranked PvP!",
     "FIRST_JOIN_TEXT": "С чего начнёте?",
     "FIRST_JOIN_TUTORIAL": "[yellow]Обучение[white] (2 мин)",

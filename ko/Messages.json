@@ -1,4 +1,8 @@
 {
+    "FIRST_JOIN_TITLE": "Ranked PvP에 오신 것을 환영합니다!",
+    "FIRST_JOIN_PLAY": "지금 플레이",
+    "FIRST_JOIN_PVP": "플레이어 찾기",
+    "FIRST_JOIN_HINT": "튜토리얼은 언제든지: [yellow]/tut[]",
   "common": {
     "CREDIT_INFO": "[red]Mindustry Ranked서버[] by [green]SeaPy[]\n[yellow]웹 주소: ranked.ddns.net[]\n[#7289da]디스코드 %discord%: https://discord.gg/Md9zfaJjbz[]",
     "INFO_FORMAT": "@부터 @랭크로 강등됨, 현재 등급: @ (@),  @부터 @랭크로 승급됨\n@ -> @",

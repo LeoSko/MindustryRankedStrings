@@ -1,4 +1,8 @@
 {
+    "FIRST_JOIN_TITLE": "Ласкаво просимо до Ranked PvP!",
+    "FIRST_JOIN_PLAY": "ГРАТИ ЗАРАЗ",
+    "FIRST_JOIN_PVP": "Знайти гравця",
+    "FIRST_JOIN_HINT": "Навчання будь-коли: [yellow]/tut[]",
   "common": {
     "INFO_FORMAT": "До зниження до @: @, поточне ЕЛО: @ (@), наступне звання @: @\n@ -> @",
     "LANGUAGE_NOT_SUPPORTED": "Ця мова не підтримується: @.",

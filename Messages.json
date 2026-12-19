@@ -474,7 +474,7 @@
     "FIRST_JOIN_PVP": "Find a player",
     "FIRST_JOIN_AI_LEVEL": "[green]Fight @[white] AI now",
     "QUICK_AI_TITLE": "Play now",
-    "QUICK_AI_TEXT": "Nobody is likely to join the queue in the next minute.\nFight our strongest AI now, or wait for a player.",
+    "QUICK_AI_TEXT": "Nobody is likely to join the queue in the next minute.\nFight an easy AI now, or wait for a player.",
     "FIRST_JOIN_LATER": "Later",
     "FIRST_JOIN_LATER_HINT": "Tap the label in the top-left corner or write [yellow]/r[] to find a match, [yellow]/ai[] for a match against AI, [yellow]/tut[] for the tutorial.",
     "LEADERBOARD_FORMAT_TOP3": "Leaderboard (global):\n[red]\uE1B3 [white]@[white] ([@]@[white], [@]@ [@]#@[white])\n[orange]\uE1B4 [white]@[white] ([@]@[white], [@]@ [@]#@[white])\n[yellow]\uE1B5 [white]@[white] ([@]@[white], [@]@ [@]#@[white])",

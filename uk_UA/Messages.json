@@ -2,6 +2,8 @@
     "FIRST_JOIN_TITLE": "Ласкаво просимо до Ranked PvP!",
     "FIRST_JOIN_PLAY": "ГРАТИ ЗАРАЗ",
     "FIRST_JOIN_PVP": "Знайти гравця",
+    "FIRST_JOIN_STAY": "Залишитися й будувати в лобі",
+    "FIRST_JOIN_STAY_HINT": "Будуйте й воюйте тут скільки завгодно. [yellow]/r[] знайде матч будь-коли.",
     "FIRST_JOIN_HINT": "Навчання будь-коли: [yellow]/tut[]",
   "common": {
     "INFO_FORMAT": "До зниження до @: @, поточне ЕЛО: @ (@), наступне звання @: @\n@ -> @",
@@ -334,7 +336,7 @@
     "SPECTATE_CANT_FIND_MATCH": "[scarlet]Неможливо знайти вказану гру",
     "SPECTATE_MATCH_OVER": "[scarlet]Ця гра вже закінчилася.",
     "SPECTATE_NO_MATCHES": "Зараз немає матчів для перегляду.",
-    "BUILD_RESTRICTION": "[scarlet]Ви повинні завершити ще [yellow]@[] матчів до того,\nяк зможете будувати в Центрі.\n\nНадішліть [yellow]/r[] і чекайте матчу",
+    "BUILD_RESTRICTION": "[accent]Ви тут уперше? Будуйте зі своїх блоків, до [yellow]@[] одночасно.\n[white]Чужі блоки, таблички й накази юнітам відкриються після першого матчу.",
     "AI_WRONG_LEVEL": "[scarlet]Неправильний рівень ШІ: [yellow]@\n[scarlet]Наявні рівні: [yellow]easy, noob, normal, hard, extreme",
     "AI_EXAMPLE_USAGE": "Приклади використання:\n[yellow]/ai easy\n/ai HARD[]\nНаявні рівні: [yellow]easy, noob, normal, hard, extreme",
     "BUILDING_BLOCKED": "[scarlet]Будування у Центрі тимчасовано вимкнено адміністраторами",

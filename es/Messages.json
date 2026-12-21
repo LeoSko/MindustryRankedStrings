@@ -2,6 +2,8 @@
     "FIRST_JOIN_TITLE": "¡Bienvenido a Ranked PvP!",
     "FIRST_JOIN_PLAY": "JUGAR AHORA",
     "FIRST_JOIN_PVP": "Buscar un jugador",
+    "FIRST_JOIN_STAY": "Quedarse y construir en el lobby",
+    "FIRST_JOIN_STAY_HINT": "Construye y lucha aquí todo lo que quieras. [yellow]/r[] busca una partida en cualquier momento.",
     "FIRST_JOIN_HINT": "Tutorial cuando quieras: [yellow]/tut[]",
   "common": {
     "INFO_FORMAT": "Para bajar de rango a @: @, rango actual: @ (@), siguiente rango @: @\n@ -> @",

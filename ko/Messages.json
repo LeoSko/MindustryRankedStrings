@@ -2,6 +2,8 @@
     "FIRST_JOIN_TITLE": "Ranked PvP에 오신 것을 환영합니다!",
     "FIRST_JOIN_PLAY": "지금 플레이",
     "FIRST_JOIN_PVP": "플레이어 찾기",
+    "FIRST_JOIN_STAY": "로비에 남아 건설하기",
+    "FIRST_JOIN_STAY_HINT": "원하는 만큼 여기서 건설하고 싸우세요. [yellow]/r[]로 언제든지 경기를 찾을 수 있습니다.",
     "FIRST_JOIN_HINT": "튜토리얼은 언제든지: [yellow]/tut[]",
   "common": {
     "CREDIT_INFO": "[red]Mindustry Ranked서버[] by [green]SeaPy[]\n[yellow]웹 주소: ranked.ddns.net[]\n[#7289da]디스코드 %discord%: https://discord.gg/Md9zfaJjbz[]",
@@ -382,7 +384,7 @@
     "SPECTATE_CANT_FIND_MATCH": "[scarlet]해당 경기를 찾을 수 없습니다.",
     "SPECTATE_MATCH_OVER": "[scarlet]이 경기는 이미 끝났습니다.",
     "SPECTATE_NO_MATCHES": "지금 관전할 수 있는 경기가 없습니다.",
-    "BUILD_RESTRICTION": "[scarlet]로비에서 건설하기 전에 [yellow]@[]번 이상 경기를 완료해야 합니다.\n\n[yellow]/r[]을 입력하고 상대를 기다리세요.",
+    "BUILD_RESTRICTION": "[accent]처음이신가요? 자신의 블록을 한 번에 [yellow]@[]개까지 건설할 수 있습니다.\n[white]다른 플레이어의 블록, 메시지 블록, 유닛 명령은 첫 경기 후에 열립니다.",
     "BUILD_RESTRICTION_HIDDEN_NAME": "[scarlet]히든 네임은 로비에서 건설이 제한됩니다.",
     "BUILDING_BLOCKED": "[scarlet]관리자에 의해 일시적으로 로비에서 건설이 제한됩니다.",
     "NOT_QUEUED_BUTTON": "대기열에 없음",

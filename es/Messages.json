@@ -5,6 +5,11 @@
     "FIRST_JOIN_STAY": "Quedarse y construir en el lobby",
     "FIRST_JOIN_STAY_HINT": "Construye y lucha aquí todo lo que quieras. [yellow]/r[] busca una partida en cualquier momento.",
     "FIRST_JOIN_HINT": "Tutorial cuando quieras: [yellow]/tut[]",
+    "FIRST_MATCH_CORE_LABEL": "[yellow]Tu núcleo[]",
+    "FIRST_MATCH_HINT": "[yellow]Cómo empezar[]\nAbajo a la derecha: \uE85E, luego el taladro %mechanical-drill%.\n@\nDespués cintas %conveyor% a tu núcleo.",
+    "FIRST_MATCH_HINT_EREKIR": "[yellow]Cómo empezar[]\nAbajo a la derecha: \uE810, luego la turbina %turbine-condenser%.\n@\nDa energía a tus primeros taladros %plasma-bore%.",
+    "FIRST_MATCH_PLACE": "Sigue la [green]línea verde[] y haz clic en un cuadro.",
+    "FIRST_MATCH_PLACE_MOBILE": "Sigue la [green]línea verde[],\ntoca un cuadro y después [green]\uE800[].",
   "common": {
     "INFO_FORMAT": "Para bajar de rango a @: @, rango actual: @ (@), siguiente rango @: @\n@ -> @",
     "LANGUAGE_NOT_SUPPORTED": "Idioma no supportado: @.",

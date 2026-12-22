@@ -5,6 +5,11 @@
     "FIRST_JOIN_STAY": "Залишитися й будувати в лобі",
     "FIRST_JOIN_STAY_HINT": "Будуйте й воюйте тут скільки завгодно. [yellow]/r[] знайде матч будь-коли.",
     "FIRST_JOIN_HINT": "Навчання будь-коли: [yellow]/tut[]",
+    "FIRST_MATCH_CORE_LABEL": "[yellow]Ваше ядро[]",
+    "FIRST_MATCH_HINT": "[yellow]З чого почати[]\nПраворуч унизу: \uE85E, потім бур %mechanical-drill%.\n@\nДалі конвеєри %conveyor% до ядра.",
+    "FIRST_MATCH_HINT_EREKIR": "[yellow]З чого почати[]\nПраворуч унизу: \uE810, потім турбіна %turbine-condenser%.\n@\nВона дає енергію першим бурам %plasma-bore%.",
+    "FIRST_MATCH_PLACE": "За [green]зеленою лінією[] натисніть на квадрат.",
+    "FIRST_MATCH_PLACE_MOBILE": "За [green]зеленою лінією[] натисніть\nна квадрат, потім на [green]\uE800[].",
   "common": {
     "INFO_FORMAT": "До зниження до @: @, поточне ЕЛО: @ (@), наступне звання @: @\n@ -> @",
     "LANGUAGE_NOT_SUPPORTED": "Ця мова не підтримується: @.",

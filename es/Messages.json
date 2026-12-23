@@ -13,6 +13,12 @@
     "FIRST_MATCH_HINT": "[yellow]Cómo empezar[]\nAbajo a la derecha: \uE85E, luego el taladro %mechanical-drill%.\n@\nDespués cintas %conveyor% a tu núcleo.",
     "FIRST_MATCH_HINT_EREKIR": "[yellow]Cómo empezar[]\nAbajo a la derecha: \uE810, luego la turbina %turbine-condenser%.\n@\nDa energía a tus primeros taladros %plasma-bore%.",
     "FIRST_MATCH_PLACE": "Sigue la [green]línea verde[] y haz clic en un cuadro.",
+    "NEXT_STEP_PRESS": "[yellow]Ahora: grafito[]\nPon una prensa %graphite-press% junto a un taladro de carbón.\n@",
+    "NEXT_STEP_SMELTER": "[yellow]Ahora: silicio[]\nHorno %silicon-smelter% + generador %combustion-generator%, uno al lado del otro.\nLlévales carbón %coal% y arena %sand%.\n@",
+    "NEXT_STEP_FACTORY": "[yellow]Ahora: tu primera unidad[]\nConstruye una fábrica aérea %air-factory%. Tócala y elige %flare%.\nNecesita silicio %silicon% y energía.\n@",
+    "NEXT_STEP_ATTACK": "[yellow]¡Ataca![]\nLa [green]línea verde[] lleva al núcleo enemigo más cercano.\n@",
+    "NEXT_STEP_COMMAND": "Mantén Shift, selecciona tus unidades y haz clic derecho en el núcleo.",
+    "NEXT_STEP_COMMAND_MOBILE": "Toca \uE86D abajo a la izquierda, selecciona tus unidades y toca el núcleo.",
     "FIRST_MATCH_PLACE_MOBILE": "Sigue la [green]línea verde[],\ntoca un cuadro y después [green]\uE800[].",
   "common": {
     "INFO_FORMAT": "Para bajar de rango a @: @, rango actual: @ (@), siguiente rango @: @\n@ -> @",

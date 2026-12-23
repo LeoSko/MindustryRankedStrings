@@ -13,6 +13,12 @@
     "FIRST_MATCH_HINT": "[yellow]З чого почати[]\nПраворуч унизу: \uE85E, потім бур %mechanical-drill%.\n@\nДалі конвеєри %conveyor% до ядра.",
     "FIRST_MATCH_HINT_EREKIR": "[yellow]З чого почати[]\nПраворуч унизу: \uE810, потім турбіна %turbine-condenser%.\n@\nВона дає енергію першим бурам %plasma-bore%.",
     "FIRST_MATCH_PLACE": "За [green]зеленою лінією[] натисніть на квадрат.",
+    "NEXT_STEP_PRESS": "[yellow]Далі: графіт[]\nПостав прес %graphite-press% поруч із буром на вугіллі.\n@",
+    "NEXT_STEP_SMELTER": "[yellow]Далі: кремній[]\nПлавильня %silicon-smelter% + генератор %combustion-generator% поруч.\nПідведи до них вугілля %coal% і пісок %sand%.\n@",
+    "NEXT_STEP_FACTORY": "[yellow]Далі: перший юніт[]\nЗбудуй повітряну фабрику %air-factory%. Натисни на неї, обери %flare%.\nЇй потрібні кремній %silicon% та енергія.\n@",
+    "NEXT_STEP_ATTACK": "[yellow]В атаку![]\n[green]Зелена лінія[] веде до найближчого ворожого ядра.\n@",
+    "NEXT_STEP_COMMAND": "Тримай Shift, виділи юнітів, натисни правою кнопкою на ядро.",
+    "NEXT_STEP_COMMAND_MOBILE": "Натисни \uE86D зліва внизу, виділи юнітів, натисни на ядро.",
     "FIRST_MATCH_PLACE_MOBILE": "За [green]зеленою лінією[] натисніть\nна квадрат, потім на [green]\uE800[].",
   "common": {
     "INFO_FORMAT": "До зниження до @: @, поточне ЕЛО: @ (@), наступне звання @: @\n@ -> @",

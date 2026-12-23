@@ -266,6 +266,7 @@
     "FIRST_MATCH_PLACE": "По [green]зелёной линии[] нажмите на квадрат.",
     "NEXT_STEP_PRESS": "[yellow]Дальше: графит[]\nПоставь пресс %graphite-press% рядом с буром на угле.\n@",
     "NEXT_STEP_SMELTER": "[yellow]Дальше: кремний[]\nПлавильня %silicon-smelter% + генератор %combustion-generator% рядом.\nПодведи к ним уголь %coal% и песок %sand%.\n@",
+    "NEXT_STEP_SILICON": "[yellow]Дальше: кремний в ядро[]\nПроложи конвейеры %conveyor% вдоль [green]зелёной линии[].\nФабрика юнитов стоит @ %silicon%.\nБольше буров на угле %coal% и песке %sand%: пойдёт быстрее.",
     "NEXT_STEP_FACTORY": "[yellow]Дальше: первый юнит[]\nПострой воздушную фабрику %air-factory%. Нажми на неё, выбери %flare%.\nЕй нужны кремний %silicon% и энергия.\n@",
     "NEXT_STEP_ATTACK": "[yellow]В атаку![]\n[green]Зелёная линия[] ведёт к ближайшему вражескому ядру.\n@",
     "NEXT_STEP_COMMAND": "Держи Shift, выдели юнитов, нажми правой кнопкой на ядро.",

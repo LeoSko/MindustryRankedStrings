@@ -16,6 +16,7 @@
     "NEXT_STEP_PRESS": "[yellow]Далі: графіт[]\nПостав прес %graphite-press% поруч із буром на вугіллі.\n@",
     "NEXT_STEP_SMELTER": "[yellow]Далі: кремній[]\nПлавильня %silicon-smelter% + генератор %combustion-generator% поруч.\nПідведи до них вугілля %coal% і пісок %sand%.\n@",
     "NEXT_STEP_SILICON": "[yellow]Далі: кремній до ядра[]\nПроклади конвеєри %conveyor% вздовж [green]зеленої лінії[].\nФабрика юнітів коштує @ %silicon%.\nБільше бурів на вугіллі %coal% і піску %sand%: піде швидше.",
+    "NEXT_STEP_SILICON_BRIDGE": "[yellow]Далі: кремній до ядра[]\nПотрібні мости: шлях закритий.\nПостав мостові конвеєри %bridge-conveyor% на зелені квадрати.\nПотім конвеєри %conveyor%: плавильня, мости, ядро.\nФабрика юнітів коштує @ %silicon%.",
     "NEXT_STEP_FACTORY": "[yellow]Далі: перший юніт[]\nЗбудуй повітряну фабрику %air-factory%. Натисни на неї, обери %flare%.\nЇй потрібні кремній %silicon% та енергія.\n@",
     "NEXT_STEP_ATTACK": "[yellow]В атаку![]\n[green]Зелена лінія[] веде до найближчого ворожого ядра.\n@",
     "NEXT_STEP_COMMAND": "Тримай Shift, виділи юнітів, натисни правою кнопкою на ядро.",

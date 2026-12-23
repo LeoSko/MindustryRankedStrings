@@ -348,6 +348,7 @@
     "NEXT_STEP_PRESS": "[yellow]Next: graphite[]\nBuild a press %graphite-press% beside a coal drill.\n@",
     "NEXT_STEP_SMELTER": "[yellow]Next: silicon[]\nSmelter %silicon-smelter% + generator %combustion-generator%, side by side.\nBring them coal %coal% and sand %sand%.\n@",
     "NEXT_STEP_SILICON": "[yellow]Next: silicon to your core[]\nLay conveyors %conveyor% along the [green]green line[].\nA unit factory costs @ %silicon%.\nMore coal %coal% and sand %sand% drills make it faster.",
+    "NEXT_STEP_SILICON_BRIDGE": "[yellow]Next: silicon to your core[]\nBridges needed: the way is blocked.\nPut bridge conveyors %bridge-conveyor% on the green squares.\nThen conveyors %conveyor%: smelter, bridges, core.\nA unit factory costs @ %silicon%.",
     "NEXT_STEP_FACTORY": "[yellow]Next: your first unit[]\nBuild an air factory %air-factory%. Tap it, pick %flare%.\nIt needs silicon %silicon% and power.\n@",
     "NEXT_STEP_ATTACK": "[yellow]Attack![]\nThe [green]green line[] shows the nearest enemy core.\n@",
     "NEXT_STEP_COMMAND": "Hold Shift, select your units, right-click the core.",

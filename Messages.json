@@ -476,6 +476,8 @@
     "FIRST_JOIN_PLAY": "PLAY NOW",
     "FIRST_JOIN_HINT": "Tutorial any time: [yellow]/tut[]",
     "FIRST_JOIN_TEXT": "What do you want to do first?",
+    "FIRST_JOIN_TUTORIAL": "[yellow]Tutorial[white] (2 min)",
+    "FIRST_JOIN_AI": "[green]Play vs AI[white] now",
     "FIRST_JOIN_PVP": "Find a player",
     "FIRST_JOIN_AI_LEVEL": "[green]Fight @[white] AI now",
     "QUICK_AI_TITLE": "Play now",

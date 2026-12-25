@@ -117,7 +117,6 @@
     "MATCH_END_DRAW": "[yellow]La partida terminó en empate.[]",
     "MATCH_END_TEAM_WON": "[#@]@[] ganó la partida.",
     "BACK_FORMAT": "Vuelta al [red]lobby[] en @ s. [yellow]/hub[] para ir ahora.",
-    "AUTOSPEC_ON": "Cámara auto: [lime]sí[] [yellow]/ac[]",
     "JOINED_AS_SPECTATOR": "Eres espectador: [yellow]/hub[] para volver, toca un núcleo para ver datos, [yellow]/t[] chat con todos.",
     "SPECTATE_MODE_RESOURCES_ABS": "recursos del núcleo",
     "SPECTATE_MODE_RESOURCES_RATES": "recursos por segundo",

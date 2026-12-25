@@ -363,7 +363,6 @@
     "MATCH_END_DRAW": "[yellow]Матч закінчився нічиєю.[]",
     "MATCH_END_TEAM_WON": "[#@]@[]: перемога в матчі.",
     "BACK_FORMAT": "Повернення до [red]лобі[] через @ с. [yellow]/hub[] щоб вийти зараз.",
-    "AUTOSPEC_ON": "Автокамера: [lime]увімк.[] [yellow]/ac[]",
     "SPECTATE_MODE_RESOURCES_ABS": "ресурси ядра",
     "SPECTATE_MODE_RESOURCES_RATES": "ресурси за секунду",
     "SPECTATE_MODE_NONE": "приховано",

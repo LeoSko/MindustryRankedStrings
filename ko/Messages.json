@@ -449,7 +449,6 @@
     "MATCH_END_DRAW": "[yellow]무승부로 끝났습니다.[]",
     "MATCH_END_TEAM_WON": "[#@]@[] 팀이 승리했습니다.",
     "BACK_FORMAT": "@초 후 [red]로비[]로 돌아갑니다. 지금 나가려면 [yellow]/hub[]",
-    "AUTOSPEC_ON": "자동 카메라: [lime]켜짐[] [yellow]/ac[]",
     "SPECTATE_MODE_RESOURCES_ABS": "코어 자원",
     "SPECTATE_MODE_RESOURCES_RATES": "초당 자원",
     "SPECTATE_MODE_NONE": "숨김",

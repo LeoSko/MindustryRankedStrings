@@ -659,7 +659,6 @@
     "MATCH_END_DRAW": "[yellow]The match ended in a draw.[]",
     "MATCH_END_TEAM_WON": "[#@]@[] won the match.",
     "BACK_FORMAT": "Back to the [red]lobby[] in @ s. [yellow]/hub[] to go now.",
-    "AUTOSPEC_ON": "Auto camera: [lime]on[] [yellow]/ac[]",
     "TIEBREAKER": "Tiebreaker",
     "RECONNECTS_LEFT": "You have [red]@[] reconnections left! To surrender send [yellow]/surrender",
     "PLAYER_RECONNECTED": "Player @[white] ([#@]@[]) reconnected, he has [yellow]@[] reconnections left.",

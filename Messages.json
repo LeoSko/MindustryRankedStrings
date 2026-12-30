@@ -515,6 +515,7 @@
     "PLAYER_LEFT_QUEUE": "[red]Player left the queue, looking for another one[white]",
     "EMPTY_LEADERBOARD": "Waiting more players",
     "NOT_WAITING_FOR_MATCH": "You are [red]NOT waiting[white] for a match.",
+    "MATCH_START_FAILED": "[scarlet]Your match did not start after 3 tries, so you left the queue. Please try again in a few minutes.",
     "IN_THE_QUEUE": "You are in the queue now.",
     "IN_THE_QUEUE_CUSTOM": "You are in the queue for custom match now.",
     "AI_WRONG_LEVEL": "[scarlet]Wrong AI level: [yellow]@\n[scarlet]Available levels: [yellow]easy, noob, normal, hard, extreme",

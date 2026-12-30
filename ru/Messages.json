@@ -406,6 +406,7 @@
     "SPECTATE_SUGGESTION": "[white]либо наблюдайте за боем @[white] командой [yellow]/s @\n[white]@[white]",
     "EMPTY_LEADERBOARD": "Ожидание игроков",
     "NOT_WAITING_FOR_MATCH": "Вы [red]НЕ[white] в очереди.",
+    "MATCH_START_FAILED": "[scarlet]Матч не запустился за 3 попытки, поэтому вы вышли из очереди. Попробуйте ещё раз через несколько минут.",
     "IN_THE_QUEUE": "Вы в очереди.",
     "GROUP": "[yellow]Группа:[]",
     "GROUP_USAGE": "Добавьте имя группы, к которой хотите подключиться или сообщите другим игрокам имя своей группы: [yellow]/g @",

@@ -1,7 +1,7 @@
 {
   "common": {
-    "MENU_VIEW_LIVE": "Partidas",
-    "MENU_VIEW_REPLAYS": "Repeticiones",
+    "MENU_VIEW_LIVE": "En vivo",
+    "MENU_VIEW_REPLAYS": "Replays",
     "MENU_VIEW_NEWS": "Noticias",
     "MENU_VIEW_LIVE_LEAD": "Toca una partida para verla.",
     "MENU_VIEW_MINUTES": "@ min",

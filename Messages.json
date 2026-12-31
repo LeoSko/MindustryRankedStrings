@@ -1,6 +1,6 @@
 {
   "common": {
-    "MENU_VIEW_LIVE": "Matches",
+    "MENU_VIEW_LIVE": "Live",
     "MENU_VIEW_REPLAYS": "Replays",
     "MENU_VIEW_NEWS": "News",
     "MENU_VIEW_LIVE_LEAD": "Tap a match to watch it.",

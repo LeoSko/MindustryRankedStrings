@@ -308,6 +308,8 @@
     "NOT_WAITING_FOR_MATCH": "[red]NO estás esperando[white] a una partida.",
     "MATCH_START_FAILED": "[scarlet]Tu partida no empezó tras 3 intentos, así que saliste de la cola. Inténtalo de nuevo en unos minutos.",
     "IN_THE_QUEUE": "Ahora estás en cola.",
+    "AI_NOT_ON_EREKIR": "[scarlet]La IA todavía no juega en mapas de Erekir. Elige un mapa de Serpulo.",
+    "AI_ONLY_EXPERIMENTAL": "[accent]Solo la IA EXPERIMENTAL juega en mapas de Erekir, así que juegas contra ella.",
     "ABOUT_TO_BEGIN_FORMAT": "[red]¡Partida encontrada!\nComienza en @ segundos.@",
     "HARD_SHUTDOWN": "El server se está reiniciando por mantenimiento. Intenta volver a conectarte en algunos minutos.\n\n@",
     "MAX_LIMIT_DIFF": "99999 máx. O envia [yellow]/nolimit",

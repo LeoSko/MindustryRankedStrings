@@ -547,6 +547,8 @@
     "NOT_WAITING_FOR_MATCH": "대기열에서 [red]퇴장[white]했습니다.",
     "MATCH_START_FAILED": "[scarlet]3번 시도했지만 매치가 시작되지 않아 대기열에서 나왔습니다. 몇 분 후에 다시 시도하세요.",
     "IN_THE_QUEUE": "대기열에 [green]입장[]했습니다.",
+    "AI_NOT_ON_EREKIR": "[scarlet]AI는 아직 Erekir 맵에서 플레이하지 않습니다. Serpulo 맵을 선택하세요.",
+    "AI_ONLY_EXPERIMENTAL": "[accent]Erekir 맵에서는 EXPERIMENTAL AI만 플레이하므로 이 AI와 대전합니다.",
     "AI_WRONG_LEVEL": "[scarlet]잘못된 AI 레벨: [yellow]@\n[scarlet]가능한 AI 레벨: [yellow]easy, noob, normal, hard, extreme",
     "AI_EXAMPLE_USAGE": "사용 예시:\n[yellow]/ai easy\n/ai HARD[]\n사용 가능한 레벨과 등급 레이팅:\n@추천: [yellow]/ai @",
     "ABOUT_TO_BEGIN_FORMAT": "[red]매칭 완료!\n@ 초 후에 시작됨.@",

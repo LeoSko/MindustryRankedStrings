@@ -518,6 +518,8 @@
     "NOT_WAITING_FOR_MATCH": "Ви наразі [red]НЕ шукаєте[white] матч.",
     "MATCH_START_FAILED": "[scarlet]Матч не запустився за 3 спроби, тому ви вийшли з черги. Спробуйте ще раз за кілька хвилин.",
     "IN_THE_QUEUE": "Тепер ви в черзі.",
+    "AI_NOT_ON_EREKIR": "[scarlet]ШІ поки не грає на мапах Erekir. Виберіть мапу Serpulo.",
+    "AI_ONLY_EXPERIMENTAL": "[accent]На мапах Erekir грає лише ШІ EXPERIMENTAL, тому ви граєте проти нього.",
     "ABOUT_TO_BEGIN_FORMAT": "[red]Гру знайдено!\nПочаток через @ секунд.@",
     "HARD_SHUTDOWN": "Сервер перезавантажується через технічне обслуговування. Спробуйте знову підʼєднатися через пару хвилин.\n\n@",
     "MAX_LIMIT_DIFF": "99999 — максимум, або надішліть [yellow]/nolimit",

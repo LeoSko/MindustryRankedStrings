@@ -624,6 +624,8 @@
     "NOT_WAITING_FOR_MATCH": "You are [red]NOT waiting[white] for a match.",
     "MATCH_START_FAILED": "[scarlet]Your match did not start after 3 tries, so you left the queue. Please try again in a few minutes.",
     "IN_THE_QUEUE": "You are in the queue now.",
+    "AI_NOT_ON_EREKIR": "[scarlet]The AI does not play Erekir maps yet. Choose a Serpulo map.",
+    "AI_ONLY_EXPERIMENTAL": "[accent]Only the EXPERIMENTAL AI plays Erekir maps, so you play against it.",
     "IN_THE_QUEUE_CUSTOM": "You are in the queue for custom match now.",
     "AI_WRONG_LEVEL": "[scarlet]Wrong AI level: [yellow]@\n[scarlet]Available levels: [yellow]easy, noob, normal, hard, extreme",
     "AI_EXAMPLE_USAGE": "Example usages:\n[yellow]/ai easy\n/ai HARD[]\nAvailable levels and their rating:\n@Recommended: [yellow]/ai @[]\nYou can also select map: [yellow]/ai @ @",

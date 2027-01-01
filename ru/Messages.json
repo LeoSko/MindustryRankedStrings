@@ -407,6 +407,8 @@
     "EMPTY_LEADERBOARD": "Ожидание игроков",
     "NOT_WAITING_FOR_MATCH": "Вы [red]НЕ[white] в очереди.",
     "IN_THE_QUEUE": "Вы в очереди.",
+    "AI_NOT_ON_EREKIR": "[scarlet]ИИ пока не играет на картах Erekir. Выберите карту Serpulo.",
+    "AI_ONLY_EXPERIMENTAL": "[accent]На картах Erekir играет только ИИ EXPERIMENTAL, поэтому вы играете против него.",
     "GROUP": "[yellow]Группа:[]",
     "GROUP_USAGE": "Добавьте имя группы, к которой хотите подключиться или сообщите другим игрокам имя своей группы: [yellow]/g @",
     "GROUP_USAGE_KICK": "Вы уже является лидером другой группы. Выгоните других игроков командой [yellow]/kg [name]\n@",
